@@ -86,11 +86,13 @@ nav.menu a{text-decoration:none;color:var(--mut)}nav.menu a:hover{color:var(--y)
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.grid{grid-template-columns:1fr}}
 /* work: before/after */
-.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
-.ba{margin:0;background:var(--s1);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wgrid{grid-template-columns:1fr}}
+.ba{margin:0;background:var(--s1);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--y)}
 .pair div{position:relative}
-.pair img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.pair img{display:block;width:100%;aspect-ratio:8/9;object-fit:cover}
 .tagv,.tagn{position:absolute;left:8px;bottom:8px;padding:3px 10px;border-radius:999px;font:800 12px Montserrat,sans-serif}
 .tagv{background:rgba(0,0,0,.75);color:#fff}.tagn{background:var(--y);color:#111}
 .ba figcaption{padding:10px 14px 12px}
